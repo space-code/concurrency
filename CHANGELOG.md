@@ -14,7 +14,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 <!-- git-cliff: end of header -->
+## [Unreleased]
 
+### Miscellaneous Tasks
+- Update runners
+  - Contributed by [@ns-vasilev](https://github.com/ns-vasilev) in Pull Request [#63](https://github.com/space-code/concurrency/pull/63).
 
 ## [0.4.0](https://github.com/space-code/concurrency/releases/tag/0.4.0)
 
@@ -99,6 +103,7 @@ Released on 2024-12-25. All issues associated with this milestone can be found u
 - Bump the Swift version to 6.0
   - Contributed by [@ns-vasilev](https://github.com/ns-vasilev) in Pull Request [#1](https://github.com/space-code/concurrency/pull/1).
 
+[unreleased]: https://github.com/space-code/concurrency/compare/0.4.0..HEAD
 [0.4.0]: https://github.com/space-code/concurrency/compare/0.3.1..0.4.0
 [0.3.1]: https://github.com/space-code/concurrency/compare/0.3.0..0.3.1
 [0.3.0]: https://github.com/space-code/concurrency/compare/0.2.0..0.3.0
